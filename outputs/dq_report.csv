@@ -1,0 +1,41 @@
+dimension,table,column,check_description,failed_rows,total_rows,fail_pct,threshold_pct,result
+Completeness,customers,customer_id,customer_id is not NULL/blank,0,1500,0.0,0.0,PASS
+Completeness,customers,full_name,full_name is not NULL/blank,1,1500,0.07,0.0,FAIL
+Completeness,customers,phone,phone is not NULL/blank,0,1500,0.0,0.0,PASS
+Completeness,customers,city,city is not NULL/blank,0,1500,0.0,0.0,PASS
+Completeness,customers,registration_date,registration_date is not NULL/blank,0,1500,0.0,0.0,PASS
+Completeness,customers,member_tier,member_tier is not NULL/blank,0,1500,0.0,0.0,PASS
+Completeness,customers,email,email filled (optional field: tolerate <= 15% empty),140,1500,9.33,15.0,PASS
+Uniqueness,customers,customer_id,customer_id is unique (PK),0,1500,0.0,0.0,PASS
+Uniqueness,customers,phone,phone unique after normalisation (1 phone = 1 member),4,1500,0.27,0.0,FAIL
+Uniqueness,customers,email,email unique (when filled),0,1360,0.0,0.0,PASS
+Validity,customers,member_tier,"member_tier in ['GOLD', 'PLATINUM', 'REGULAR', 'SILVER']",2,1500,0.13,0.0,FAIL
+Validity,customers,email,email format x@domain.tld,2,1360,0.15,0.0,FAIL
+Validity,customers,phone,phone (normalised) = 08 + 8-11 digits,0,1500,0.0,0.0,PASS
+Validity,customers,registration_date,registration_date parses,0,1500,0.0,0.0,PASS
+Consistency,customers,phone,phone stored in one canonical format (08...),722,1500,48.13,0.0,FAIL
+Consistency,customers,city,city in the store-area city master,1,1500,0.07,0.0,FAIL
+Accuracy,customers,registration_date,registration_date not after as-of (2025-12-31),1,1500,0.07,0.0,FAIL
+Accuracy,customers,registration_date,registration_date not before program start (2019-01-01),1,1500,0.07,0.0,FAIL
+Timeliness,customers,registration_date,"latest registration within 90 days of as-of (actual 2025-06-28, lag 186 days)",1,1,100.0,0.0,FAIL
+Completeness,products,product_id,product_id is not NULL/blank,0,69,0.0,0.0,PASS
+Completeness,products,product_name,product_name is not NULL/blank,0,69,0.0,0.0,PASS
+Completeness,products,category,category is not NULL/blank,0,69,0.0,0.0,PASS
+Completeness,products,supplier_id,supplier_id is not NULL/blank,0,69,0.0,0.0,PASS
+Completeness,products,unit_price,unit_price is not NULL/blank,1,69,1.45,0.0,FAIL
+Completeness,products,unit_of_measure,unit_of_measure is not NULL/blank,0,69,0.0,0.0,PASS
+Completeness,products,shelf_life_days,shelf_life_days is not NULL/blank,0,69,0.0,0.0,PASS
+Completeness,products,requires_prescription,requires_prescription is not NULL/blank,0,69,0.0,0.0,PASS
+Uniqueness,products,product_id,product_id is unique (PK),0,69,0.0,0.0,PASS
+Uniqueness,products,product_name,product_name unique after LOWER + TRIM + collapse spaces,2,69,2.9,0.0,FAIL
+Validity,products,category,category in the category master,2,69,2.9,0.0,FAIL
+Validity,products,unit_of_measure,"unit_of_measure in ['BOTTLE', 'BOX', 'PCS', 'STRIP', 'TUBE']",1,69,1.45,0.0,FAIL
+Validity,products,product_id,product_id = 'SKU' + 5 digits,0,69,0.0,0.0,PASS
+Validity,products,unit_price,unit_price > 0 (NULL fails),2,69,2.9,0.0,FAIL
+Consistency,products,product_name,no leading/trailing/double spaces,2,69,2.9,0.0,FAIL
+Consistency,products,product_name,product_name is not all lower case,2,69,2.9,0.0,FAIL
+Consistency,products,"requires_prescription, category",requires_prescription = True <=> category = Prescription,3,69,4.35,0.0,FAIL
+Consistency,products,product_id,every product_id in transaction_items exists in products,0,67,0.0,0.0,PASS
+Accuracy,products,shelf_life_days,shelf_life_days between 30 and 1825,2,69,2.9,0.0,FAIL
+Accuracy,products,unit_price,unit_price within 1/10x - 10x of its category median,1,69,1.45,0.0,FAIL
+Timeliness,products,product_id,product has an inventory snapshot in the last 7 days (to 2025-12-31),0,69,0.0,0.0,PASS

@@ -1,0 +1,70 @@
+product_id,product_name,category,sub_category,supplier_id,unit_price,unit_of_measure,shelf_life_days,requires_prescription
+SKU00001,SehatKu Paracetamol 500mg,OTC,Pain Relief,SUP09,13500.0,STRIP,729,False
+SKU00002,Generic Paracetamol 500mg,OTC,Pain Relief,SUP03,26500.0,STRIP,681,False
+SKU00003,SehatKu Ibuprofen 400mg,OTC,Pain Relief,SUP10,18000.0,STRIP,805,True
+SKU00004,Generic Ibuprofen 400mg,OTC,Pain Relief,SUP06,22000.0,STRIP,847,False
+SKU00005,SehatKu Cough Syrup 100ml,OTc,Cough & Cold,SUP06,35000.0,STRIP,988,False
+SKU00006,Generic Cough Syrup 100ml,OTC,Cough & Cold,SUP08,25500.0,STRIP,885,False
+SKU00007,SehatKu Cold Relief Tablet,OTC,Cough & Cold,SUP04,34500.0,STRIP,798,False
+SKU00008,Generic Cold Relief Tablet,OTC,Cough & Cold,SUP03,30000.0,STRIP,628,False
+SKU00009,SehatKu Antacid Tablet,OTC,Digestive,SUP09,23000.0,STRIP,603,False
+SKU00010,Generic Antacid Tablet ,OTC,Digestive,SUP01,18000.0,STRIP,559,False
+SKU00011,SehatKu Oral Rehydration Salt,OTC,Digestive,SUP02,20000.0,STRIP,1078,False
+SKU00012,Generic Oral Rehydration Salt,OTC,Digestive,SUP05,0.0,STRIP,1049,False
+SKU00013,SehatKu Cetirizine 10mg,Limited OTC,Antihistamine,SUP09,31500.0,STRIP,784,False
+SKU00014,Generic Cetirizine 10mg,Limited OTC,Antihistamine,SUP06,18000.0,STRIP,815,False
+SKU00015,SehatKu Loratadine 10mg,Limited OTC,Antihistamine,SUP04,17000.0,STRIP,1091,False
+SKU00016,Generic Loratadine 10mg,Limited OTC,Antihistamine,SUP01,11500.0,STRIP,646,False
+SKU00017,SehatKu Miconazole Cream,Limited OTC,Antifungal,SUP10,33500.0,STRIP,1029,False
+SKU00018,Generic Miconazole Cream,Limited OTC,Antifungal,SUP03,34500.0,STRIP,745,False
+SKU00019,SehatKu Ketoconazole Cream,Limited OTC,Antifungal,SUP05,8000.0,STRIP,882,False
+SKU00020,Generic Ketoconazole Cream,Limited OTC,Antifungal,SUP09,32500.0,STRIP,625,False
+SKU00021,SehatKu Amoxicillin 500mg,Prescription,Antibiotic,SUP06,59000.0,STRIP,1075,True
+SKU00022,Generic Amoxicillin 500mg,Prescription,Antibiotic,SUP09,45500.0,STRIP,822,False
+SKU00023,SehatKu Cefadroxil 500mg,Prescription,Antibiotic,SUP10,3875000.0,STRIP,932,True
+SKU00024,Generic Cefadroxil 500mg,Prescription,Antibiotic,SUP07,22000.0,STRIP,951,True
+SKU00025,SehatKu Amlodipine 5mg,Prescription,Hypertension,SUP05,30000.0,STRIP,675,True
+SKU00026,Generic Amlodipine 5mg,Prescription,Hypertension,SUP06,135000.0,STRIP,821,True
+SKU00027,SehatKu Captopril 25mg,Prescription,Hypertension,SUP07,159000.0,STRIP,920,False
+SKU00028,Generic Captopril 25mg,Prescription,Hypertension,SUP04,121000.0,STRIP,871,True
+SKU00029,SehatKu Metformin 500mg,Prescription,Diabetes,SUP02,25000.0,STRIP,906,True
+SKU00030,Generic Metformin 500mg,Prescription,Diabetes,SUP04,113500.0,STRIP,719,True
+SKU00031,SehatKu Glimepiride 2mg,Prescription,Diabetes,SUP03,40000.0,STRIP,751,True
+SKU00032,Generic Glimepiride 2mg,Prescription,Diabetes,SUP09,81000.0,STRIP,750,True
+SKU00033,SehatKu Vitamin C 1000mg,Vitamins & Supplements,Vitamin C,SUP06,245000.0,BOTTLE,508,False
+SKU00034,Generic Vitamin C 1000mg,Vitamins & Supplements,Vitamin C,SUP06,124000.0,BOTTLE,585,False
+SKU00035,SehatKu Vitamin C Effervescent,Vitamns & Supplements,Vitamin C,SUP05,168500.0,BOTTLE,564,False
+SKU00036,Generic Vitamin C Effervescent,Vitamins & Supplements,Vitamin C,SUP07,240500.0,BOTTLE,420,False
+SKU00037,SehatKu Multivitamin Adult,Vitamins & Supplements,Multivitamin,SUP06,124000.0,BOTTLE,495,False
+SKU00038,Generic Multivitamin Adult,Vitamins & Supplements,Multivitamin,SUP03,37000.0,BOTTLE,511,False
+SKU00039,sehatku multivitamin kids,Vitamins & Supplements,Multivitamin,SUP09,47000.0,BOTTLE,513,False
+SKU00040,Generic Multivitamin Kids,Vitamins & Supplements,Multivitamin,SUP10,239000.0,BOTTLE,443,False
+SKU00041,SehatKu Digital Thermometer,Medical Devices,Thermometer,SUP01,237000.0,PCS,745,False
+SKU00042,Generic Digital Thermometer,Medical Devices,Thermometer,SUP04,176500.0,PCS,1687,False
+SKU00043,SehatKu Infrared Thermometer,Medical Devices,Thermometer,SUP01,233500.0,PCS,1313,False
+SKU00044,Generic Infrared Thermometer,Medical Devices,Thermometer,SUP02,296500.0,PCS,1655,False
+SKU00045,SehatKu Surgical Mask 50pcs,Medical Devices,Mask,SUP05,331000.0,PCS,1394,False
+SKU00046,Generic Surgical Mask 50pcs,Medical Devices,Mask,SUP10,336500.0,PCS,1353,False
+SKU00047,SehatKu KN95 Mask 10pcs,Medical Devices,Mask,SUP03,55000.0,PCS,1346,False
+SKU00048,Generic KN95 Mask 10pcs,Medical Devices,Mask,SUP02,,PCS,1746,False
+SKU00049,SehatKu Blood Glucose Strip,Medical Devices,Test Kit,SUP03,195500.0,PCS,783,False
+SKU00050,Generic Blood Glucose Strip,Medical Devices,Test Kit,SUP02,135000.0,PCS,1698,False
+SKU00051,SehatKu Pregnancy Test,Medical Devices,Test Kit,SUP10,226500.0,PCS,7300,False
+SKU00052,Generic Pregnancy Test,Medical Devices,Test Kit,SUP06,26000.0,PCS,1142,False
+SKU00053,SehatKu Moisturizer 50ml,Personal Care,Skin Care,SUP10,56500.0,TUBE,520,False
+SKU00054,Generic Moisturizer 50ml,Personal Care,Skin Care,SUP03,89000.0,TUBE,392,False
+SKU00055,SehatKu Sunscreen SPF50,Personal Care,Skin Care,SUP10,106500.0,TUBE,779,False
+SKU00056,Generic Sunscreen SPF50,Personal Care,Skin Care,SUP05,94000.0,BTL,764,False
+SKU00057,SehatKu Toothpaste Sensitive,Personal Care,Oral Care,SUP05,47000.0,TUBE,691,False
+SKU00058,Generic Toothpaste Sensitive,Personal Care,Oral Care,SUP08,18000.0,TUBE,383,False
+SKU00059,SehatKu Mouthwash 250ml,Personal Care,Oral Care,SUP08,52000.0,TUBE,951,False
+SKU00060,Generic Mouthwash 250ml,Personal Care,Oral Care,SUP01,110000.0,TUBE,454,False
+SKU00061,SehatKu Baby Oil 100ml,Mother & Baby,Baby Care,SUP05,388000.0,BOX,0,False
+SKU00062,Generic Baby Oil 100ml,Mother & Baby,Baby Care,SUP07,299500.0,BOX,415,False
+SKU00063,SehatKu Diaper Rash Cream,Mother & Baby,Baby Care,SUP01,224000.0,BOX,418,False
+SKU00064,Generic Diaper Rash Cream,Mother & Baby,Baby Care,SUP09,282500.0,BOX,369,False
+SKU00065,SehatKu Infant Formula 400g,Mother & Baby,Formula,SUP01,248500.0,BOX,333,False
+SKU00066,Generic Infant Formula 400g,Mother & Baby,Formula,SUP07,349500.0,BOX,375,False
+SKU00067,SehatKu Growing Up Milk 800g,Mother & Baby,Formula,SUP10,222000.0,BOX,471,False
+SKU00068,Generic Growing Up Milk 800g,Mother & Baby,Formula,SUP08,322000.0,BOX,680,False
+SKU00069,sehatku paracetamol 500mg  ,OTC,Pain Relief,SUP09,13500.0,STRIP,729,False
